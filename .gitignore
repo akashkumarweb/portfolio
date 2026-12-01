@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.output/
+.vinxi/
+.nitro/
+.tanstack/
+*.tsbuildinfo
+.cache/
+.eslintcache
+.vercel/
+.netlify/
+.wrangler/
+
+# Environment variables (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Backups, archives and temp files
+*.tar.gz
+*.tgz
+*.zip
+*.bak
+*.tmp
+tmp/
+
+# Other package managers' lockfiles (this project uses bun.lock)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+*.log
+npm-debug.log*
+bun-debug.log*
+
+# Test coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Local tool folders and notes
+.cursor/
+.claude/
+.codex/
+.gemini/
+.copilot/
+.windsurf/
+.aider*
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+
+# shadcn CLI config, not needed to build or run the site
+components.json

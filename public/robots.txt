@@ -1,0 +1,26 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /manager
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /manager
+Disallow: /api/
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /manager
+Disallow: /api/
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /manager
+Disallow: /api/
+
+User-agent: *
+Allow: /
+Disallow: /manager
+Disallow: /api/
+
+Sitemap: https://akashbuilds.com/sitemap.xml
